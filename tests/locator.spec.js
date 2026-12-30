@@ -4,6 +4,7 @@ test("Locators", async({page})=>{
         await page.goto("https://demoqa.com/automation-practice-form");
         //using Css locators -ID
         await pagwae.locator("#firstName").click();
+        await page.locator("#firstName").click();
         // await page.fill('#firstName', 'Sundar');
         await page.locator("#lastName").fill("Munuswamy");
        // await page.fill('#lastName','Munuswamy');
