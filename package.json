@@ -12,7 +12,7 @@
     "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.11",
     "allure-commandline": "^2.46.2",
-    "allure-playwright": "^3.16.0",
+    "allure-playwright": "^3.17.0",
     "playwright": "^1.65.1"
   }
 }
