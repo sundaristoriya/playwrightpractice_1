@@ -41,7 +41,7 @@ test("Locators", async({page})=>{
 }) 
 
 
-test.only('multipel locator',async({page})=>{
+test('multipel locator',async({page})=>{
 
         await page.goto("https://www.amazon.in/?&tag=googhydrabk1-21&ref=pd_sl_4uhrie6xi7_e&adgrpid=155259814713&hvpone=&hvptwo=&hvadid=831286012526&hvpos=&hvnetw=g&hvrand=11486918327293273031&hvqmt=e&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9061910&hvtargid=kwd-776851800707&hvcampaign=20577402623&hydadcr=5619_2525671&mcid=11c0c69d7e1c3f8b89596be6ab98a91e&hvocijid=11486918327293273031--&hvexpln=nav&gad_source=1");
 
